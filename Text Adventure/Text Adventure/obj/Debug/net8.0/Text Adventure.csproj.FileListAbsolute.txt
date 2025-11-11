@@ -1,0 +1,18 @@
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\bin\Debug\net8.0\Text Adventure.exe
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\bin\Debug\net8.0\Text Adventure.deps.json
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\bin\Debug\net8.0\Text Adventure.runtimeconfig.json
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\bin\Debug\net8.0\Text Adventure.dll
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\bin\Debug\net8.0\Text Adventure.pdb
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\Text Adventure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\Text Adventure.AssemblyInfoInputs.cache
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\Text Adventure.AssemblyInfo.cs
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\Text Adventure.csproj.CoreCompileInputs.cache
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\Text Adventure.dll
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\refint\Text Adventure.dll
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\Text Adventure.pdb
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\Text Adventure.genruntimeconfig.cache
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\ref\Text Adventure.dll
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\Text Adventure.csproj.AssemblyReference.cache
+D:\Projects\Projects VS Community\Text Adventure\Text Adventure\obj\Debug\net8.0\Text Adv.85D33A2C.Up2Date

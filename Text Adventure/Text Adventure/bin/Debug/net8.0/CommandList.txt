@@ -1,0 +1,13 @@
+exit
+pick up
+examine
+use
+read
+saw the chain
+turn on the light
+turn on the oven
+drink
+move wardrobe
+hug the leaf sheep slug
+open the closet
+enter the password

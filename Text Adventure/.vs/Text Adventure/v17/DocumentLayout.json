@@ -1,38 +1,38 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Projects\\Projects VS Community\\Text Adventure\\",
+  "WorkspaceRootPath": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\projects\\projects vs community\\text adventure\\text adventure\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\documents\\github\\text-adventure\\text adventure\\text adventure\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\documents\\github\\text-adventure\\text adventure\\text adventure\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\projects\\projects vs community\\text adventure\\text adventure\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\projects\\projects vs community\\text adventure\\text adventure\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\documents\\github\\text-adventure\\text adventure\\text adventure\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\projects\\projects vs community\\text adventure\\text adventure\\main character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\main character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\projects\\projects vs community\\text adventure\\text adventure\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\projects\\projects vs community\\text adventure\\text adventure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\documents\\github\\text-adventure\\text adventure\\text adventure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\projects\\projects vs community\\text adventure\\text adventure\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\documents\\github\\text-adventure\\text adventure\\text adventure\\main character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\main character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\projects\\projects vs community\\text adventure\\text adventure\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\documents\\github\\text-adventure\\text adventure\\text adventure\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\documents\\github\\text-adventure\\text adventure\\text adventure\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|d:\\documents\\github\\text-adventure\\text adventure\\text adventure\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4198606A-B625-49C5-B20F-982FCBBFE2CE}|Text Adventure\\Text Adventure.csproj|solutionrelative:text adventure\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,56 +42,69 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Item.cs",
+              "RelativeDocumentMoniker": "Text Adventure\\Item.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Item.cs",
+              "RelativeToolTip": "Text Adventure\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T10:12:03.327Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Menu.cs",
-              "DocumentMoniker": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Menu.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Menu.cs",
               "RelativeDocumentMoniker": "Text Adventure\\Menu.cs",
-              "ToolTip": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Menu.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Menu.cs",
               "RelativeToolTip": "Text Adventure\\Menu.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAgwDYAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAADYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-09T00:14:35.554Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Command.cs",
-              "DocumentMoniker": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Command.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Command.cs",
               "RelativeDocumentMoniker": "Text Adventure\\Command.cs",
-              "ToolTip": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Command.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Command.cs",
               "RelativeToolTip": "Text Adventure\\Command.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAmwDoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAABMAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-08T23:28:34.621Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Main Character.cs",
-              "DocumentMoniker": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Main Character.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Main Character.cs",
               "RelativeDocumentMoniker": "Text Adventure\\Main Character.cs",
-              "ToolTip": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Main Character.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Main Character.cs",
               "RelativeToolTip": "Text Adventure\\Main Character.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAYwFAAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAAAFAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-06T12:08:42.766Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Program.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Program.cs",
               "RelativeDocumentMoniker": "Text Adventure\\Program.cs",
-              "ToolTip": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Program.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Program.cs",
               "RelativeToolTip": "Text Adventure\\Program.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAYwE4AAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAAAMwAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-12-16T12:38:44.506Z",
               "EditorCaption": ""
@@ -100,50 +113,37 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Map.cs",
-              "DocumentMoniker": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Map.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Map.cs",
               "RelativeDocumentMoniker": "Text Adventure\\Map.cs",
-              "ToolTip": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Map.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Map.cs",
               "RelativeToolTip": "Text Adventure\\Map.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAQwEcAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAACYAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-12-19T10:12:11.512Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Item.cs",
-              "DocumentMoniker": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Item.cs",
-              "RelativeDocumentMoniker": "Text Adventure\\Item.cs",
-              "ToolTip": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Item.cs",
-              "RelativeToolTip": "Text Adventure\\Item.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-19T10:12:03.327Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Location.cs",
-              "DocumentMoniker": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Location.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Location.cs",
               "RelativeDocumentMoniker": "Text Adventure\\Location.cs",
-              "ToolTip": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Location.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Location.cs",
               "RelativeToolTip": "Text Adventure\\Location.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAADwvxcAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAABcAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-12-19T10:11:42.002Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 0,
               "Title": "Inventory.cs",
-              "DocumentMoniker": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Inventory.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Inventory.cs",
               "RelativeDocumentMoniker": "Text Adventure\\Inventory.cs",
-              "ToolTip": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Inventory.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Inventory.cs",
               "RelativeToolTip": "Text Adventure\\Inventory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABTAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACAAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-12-19T10:11:26.991Z",
               "EditorCaption": ""

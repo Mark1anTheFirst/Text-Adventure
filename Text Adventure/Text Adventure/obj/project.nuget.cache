@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "PI1G4IWkTWs=",
+  "dgSpecHash": "TaypAWscMOM=",
   "success": true,
-  "projectFilePath": "D:\\Projects\\Projects VS Community\\Text Adventure\\Text Adventure\\Text Adventure.csproj",
+  "projectFilePath": "D:\\Documents\\GitHub\\Text-Adventure\\Text Adventure\\Text Adventure\\Text Adventure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\marki\\.nuget\\packages\\system.windows.extensions\\9.0.1\\system.windows.extensions.9.0.1.nupkg.sha512"
   ],
